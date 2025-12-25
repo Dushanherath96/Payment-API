@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\DOTNET\\PaymentAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB9253DF-F43F-4906-9E92-AA27EDBFB0DA}|PaymentAPI\\PaymentAPI.csproj|f:\\dotnet\\paymentapi\\paymentapi\\controllers\\paymentdetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB9253DF-F43F-4906-9E92-AA27EDBFB0DA}|PaymentAPI\\PaymentAPI.csproj|solutionrelative:paymentapi\\controllers\\paymentdetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB9253DF-F43F-4906-9E92-AA27EDBFB0DA}|PaymentAPI\\PaymentAPI.csproj|f:\\dotnet\\paymentapi\\paymentapi\\models\\paymentdetailcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB9253DF-F43F-4906-9E92-AA27EDBFB0DA}|PaymentAPI\\PaymentAPI.csproj|solutionrelative:paymentapi\\models\\paymentdetailcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB9253DF-F43F-4906-9E92-AA27EDBFB0DA}|PaymentAPI\\PaymentAPI.csproj|f:\\dotnet\\paymentapi\\paymentapi\\models\\paymentdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB9253DF-F43F-4906-9E92-AA27EDBFB0DA}|PaymentAPI\\PaymentAPI.csproj|solutionrelative:paymentapi\\models\\paymentdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB9253DF-F43F-4906-9E92-AA27EDBFB0DA}|PaymentAPI\\PaymentAPI.csproj|f:\\dotnet\\paymentapi\\paymentapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB9253DF-F43F-4906-9E92-AA27EDBFB0DA}|PaymentAPI\\PaymentAPI.csproj|solutionrelative:paymentapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PaymentDetailController.cs",
+              "DocumentMoniker": "F:\\DOTNET\\PaymentAPI\\PaymentAPI\\Controllers\\PaymentDetailController.cs",
+              "RelativeDocumentMoniker": "PaymentAPI\\Controllers\\PaymentDetailController.cs",
+              "ToolTip": "F:\\DOTNET\\PaymentAPI\\PaymentAPI\\Controllers\\PaymentDetailController.cs",
+              "RelativeToolTip": "PaymentAPI\\Controllers\\PaymentDetailController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAowGUAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T02:20:03.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PaymentDetailContext.cs",
+              "DocumentMoniker": "F:\\DOTNET\\PaymentAPI\\PaymentAPI\\Models\\PaymentDetailContext.cs",
+              "RelativeDocumentMoniker": "PaymentAPI\\Models\\PaymentDetailContext.cs",
+              "ToolTip": "F:\\DOTNET\\PaymentAPI\\PaymentAPI\\Models\\PaymentDetailContext.cs",
+              "RelativeToolTip": "PaymentAPI\\Models\\PaymentDetailContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:07:09.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\DOTNET\\PaymentAPI\\PaymentAPI\\Program.cs",
+              "RelativeDocumentMoniker": "PaymentAPI\\Program.cs",
+              "ToolTip": "F:\\DOTNET\\PaymentAPI\\PaymentAPI\\Program.cs",
+              "RelativeToolTip": "PaymentAPI\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T01:55:31.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaymentDetail.cs",
+              "DocumentMoniker": "F:\\DOTNET\\PaymentAPI\\PaymentAPI\\Models\\PaymentDetail.cs",
+              "RelativeDocumentMoniker": "PaymentAPI\\Models\\PaymentDetail.cs",
+              "ToolTip": "F:\\DOTNET\\PaymentAPI\\PaymentAPI\\Models\\PaymentDetail.cs",
+              "RelativeToolTip": "PaymentAPI\\Models\\PaymentDetail.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:06:46.302Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
